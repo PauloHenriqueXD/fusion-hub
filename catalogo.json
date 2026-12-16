@@ -1,0 +1,55 @@
+{
+    "schema":  1,
+    "hub":  {
+                "windows":  {
+                                "version":  "2.0.0",
+                                "url":  "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.0.0/FusionHub.exe",
+                                "size":  1097216,
+                                "sha256":  "04b1f65ccca1bf41d094764f4389e524af2bc8d02b0566c64c1f8640041497ce"
+                            },
+                "android":  {
+                                "version":  "2.0.0",
+                                "versionCode":  20000,
+                                "package":  "com.criticalpulse.hub",
+                                "url":  "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.0.0/FusionHub.apk",
+                                "size":  328450,
+                                "sha256":  "9db74ad8cd61fa9d2e5c178c04d9c81f1680019c4f6e7f7e4239ba6348d968ad"
+                            }
+            },
+    "games":  [
+                  {
+                      "id":  "critical-pulse",
+                      "name":  "Critical Pulse",
+                      "tagline":  "FPS de polícia contra ladrões para jogar com os amigos.",
+                      "description":  "A polícia protege os dois locais e desarma a bomba antes do tempo acabar. Os ladrões escolhem o caminho, plantam a bomba e seguram até explodir. No meio da partida, os lados trocam.\n\nTambém tem mata-mata em times, e os bots completam as equipes. PC e celular jogam juntos, desde que todos na sala estejam na mesma versão.",
+                      "news":  [
+                                   "O celular também pode rodar a partida quando a sala não tem PC.",
+                                   "Estatísticas e rankings separados: geral e só entre jogadores."
+                               ],
+                      "cover":  "critical-pulse/capa.jpg?v=1b69c741",
+                      "screenshots":  [
+                                          "critical-pulse/morro.jpg?v=7a318c2c",
+                                          "critical-pulse/refinaria.jpg?v=28d61247",
+                                          "critical-pulse/vila.jpg?v=c0585a3e",
+                                          "critical-pulse/arena.jpg?v=a9e08197"
+                                      ],
+                      "windows":  {
+                                      "version":  "0.13.0",
+                                      "url":  "https://github.com/PauloHenriqueXD/critical-pulse-jogo/releases/download/v0.13.0/CriticalPulse_0.13.0.zip",
+                                      "size":  92146220,
+                                      "sha256":  "e6e17803c41d3502f156d5187a7d4391aba3d8b8edc6db1b2f28fc6e106482c9",
+                                      "installedSize":  221243201,
+                                      "folder":  "CriticalPulse",
+                                      "exe":  "CriticalPulse.exe"
+                                  },
+                      "android":  {
+                                      "version":  "0.13.0",
+                                      "versionCode":  1300,
+                                      "package":  "com.criticalpulse.game",
+                                      "url":  "https://github.com/PauloHenriqueXD/critical-pulse-jogo/releases/download/v0.13.0/CriticalPulse.apk",
+                                      "size":  104953912,
+                                      "sha256":  "f2db8be231393f65e1b7d550f906fe1efe255bf4679f896fda95740814459647"
+                                  }
+                  }
+              ]
+}

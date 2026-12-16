@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fusion Hub: nossos jogos em um só lugar</title>
+<meta name="description" content="Baixe, atualize e abra nossos jogos no Windows e no Android.">
+<link rel="icon" href="icone.png">
+<style>
+@font-face{font-family:Rajdhani;src:url(fonts/Rajdhani-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Rajdhani;src:url(fonts/Rajdhani-Medium.ttf);font-weight:500;font-display:swap}
+:root{--bg:#12151c;--panel:#1b202a;--text:#e9ecf1;--muted:#aab3c0;--accent:#FFCC00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:500 1.15rem/1.5 Rajdhani,"Segoe UI",sans-serif}
+h1,h2,h3{font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.6rem,8vw,4.5rem)}h2{font-size:2rem;margin-bottom:1.25rem}h3{font-size:1.5rem}
+p{margin:.4rem 0;max-width:60ch}
+.wrap{max-width:1080px;margin:0 auto;padding:3rem 1.25rem}
+header{background:#090b10}.top{display:grid;gap:2rem;align-items:center;grid-template-columns:1fr minmax(0,320px)}.logo{aspect-ratio:auto}
+@media(max-width:700px){.top{grid-template-columns:1fr}.logo{order:-1;max-width:240px;margin:auto}}
+header p{font-size:1.35rem;max-width:36ch}
+.buttons{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.5rem}
+.button{padding:.8rem 1.6rem;background:var(--accent);color:#14161c;font-weight:700;font-size:1.35rem;text-decoration:none;border-radius:4px}
+.button:hover{background:#FFDB4D}
+.ghost{background:none;color:var(--text);box-shadow:inset 0 0 0 2px var(--accent)}.ghost:hover{background:#2a3140}
+.mobile .apk{order:-1;background:var(--accent);color:#14161c}.mobile .exe{background:none;color:var(--text);box-shadow:inset 0 0 0 2px var(--accent)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.small{color:var(--muted);font-size:1rem}
+.games{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+article{background:var(--panel);border-radius:6px;overflow:hidden}article div{padding:1rem 1.25rem 1.25rem}
+img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.steps{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+ol{padding-left:1.4rem}li{margin:.7rem 0}
+code{font:.85rem/1.4 Consolas,monospace;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<script>if(/Android/i.test(navigator.userAgent))document.body.className="mobile"</script>
+<header><div class="wrap top"><div>
+  <h1>Fusion Hub</h1>
+  <p>Nossos jogos em um só lugar, no PC e no celular. Baixe, atualize e jogue por aqui.</p>
+  <div class="buttons">
+    <a class="button exe" href="https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.0.0/FusionHub.exe">Baixar para Windows</a>
+    <a class="button ghost apk" href="https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.0.0/FusionHub.apk">Baixar para Android</a>
+  </div>
+  <p class="small">Grátis. Versão 2.0.0. Windows 10 ou 11 (64 bits) ou Android 8 ou mais novo.</p>
+</div><img class="logo" src="emblema.png" alt=""></div></header>
+<main>
+<section class="wrap"><h2>Jogos</h2><div class="games">
+<article><img src="critical-pulse/capa.jpg?v=1b69c741" alt="" loading="lazy"><div><h3>Critical Pulse</h3><p>FPS de pol&#237;cia contra ladr&#245;es para jogar com os amigos.</p><p class="small">Windows e Android</p></div></article>
+</div></section>
+<section class="wrap"><h2>Como instalar</h2><div class="steps">
+  <div><h3>No PC</h3><ol>
+    <li>Baixe o <strong>FusionHub.exe</strong> e deixe num lugar fácil, como a área de trabalho.</li>
+    <li>O Windows pode avisar que não reconhece o aplicativo, porque ele ainda não tem assinatura digital. Se você baixou por esta página, clique em <strong>Mais informações</strong> e em <strong>Executar assim mesmo</strong>.</li>
+    <li>Escolha um jogo e clique em <strong>Instalar</strong>. Não precisa de administrador, e as atualizações são automáticas.</li>
+  </ol></div>
+  <div><h3>No Android</h3><ol>
+    <li>Baixe e abra o <strong>FusionHub.apk</strong>. O Android vai pedir permissão para instalar apps do navegador. Permita só se você baixou por esta página.</li>
+    <li>Na primeira instalação de um jogo, o Android pede a mesma permissão para a Fusion Hub.</li>
+    <li>O Google Play Protect pode dizer que ainda não conhece o app e oferecer uma verificação. É normal em jogos novos fora da Play Store. Toque em <strong>Verificar app</strong> e espere o resultado.</li>
+    <li>Quando sair uma versão nova, a hub avisa e atualiza com um toque.</li>
+  </ol></div>
+</div></section>
+</main>
+<footer class="wrap small">
+  <p>SHA-256 para Windows: <code>04b1f65ccca1bf41d094764f4389e524af2bc8d02b0566c64c1f8640041497ce</code></p>
+  <p>SHA-256 para Android: <code>9db74ad8cd61fa9d2e5c178c04d9c81f1680019c4f6e7f7e4239ba6348d968ad</code></p>
+</footer>
+</body>
+</html>
