@@ -50,6 +50,40 @@
                                       "size":  104953912,
                                       "sha256":  "f2db8be231393f65e1b7d550f906fe1efe255bf4679f896fda95740814459647"
                                   }
+                  },
+                  {
+                      "id":  "sudoku",
+                      "name":  "Sudoku",
+                      "tagline":  "Um desafio novo por dia, com ranking entre os jogadores.",
+                      "description":  "Escolha Fácil, Médio ou Difícil e complete o tabuleiro com caneta e lápis. O lápis serve para anotar possibilidades. Com a caneta, o erro aparece na hora, e no Difícil o terceiro encerra a partida. Cada partida tem 3 dicas.\n\nO Desafio Diário é igual para todo mundo: quem completa no dia ganha bônus. Tempo, precisão e nível viram pontos nos rankings do dia, do mês e geral. Com a mesma conta, você começa no PC e continua no celular.\n\nPrecisa de internet e de uma conta grátis, criada com e-mail ou Google.",
+                      "news":  [
+                                   "Primeira versão, para Windows e Android.",
+                                   "Desafio Diário com calendário e bônus para quem completa no dia.",
+                                   "Rankings do dia, do mês e geral."
+                               ],
+                      "cover":  "sudoku/capa.jpg?v=73790c96",
+                      "screenshots":  [
+                                          "sudoku/partida.jpg?v=0ad12be7",
+                                          "sudoku/escuro.jpg?v=7635d62f",
+                                          "sudoku/calendario.jpg?v=7ad66e6e"
+                                      ],
+                      "windows":  {
+                                      "version":  "1.0.0",
+                                      "url":  "https://github.com/PauloHenriqueXD/sudoku-jogo/releases/download/v1.0.0/Sudoku_1.0.0.zip",
+                                      "size":  479449,
+                                      "sha256":  "9a8a5869479b00955f5e1fc8665df5b6de4f0ba8ca285d8449ce7ca4e9fb8eb1",
+                                      "installedSize":  1445957,
+                                      "folder":  "Sudoku",
+                                      "exe":  "Sudoku.exe"
+                                  },
+                      "android":  {
+                                      "version":  "1.0.0",
+                                      "versionCode":  10000,
+                                      "package":  "com.fusionhub.sudoku",
+                                      "url":  "https://github.com/PauloHenriqueXD/sudoku-jogo/releases/download/v1.0.0/Sudoku.apk",
+                                      "size":  218215,
+                                      "sha256":  "cca591d5f600271f61f36ab070228667fbd83b5b1bb18d5a026914c3551e5fcf"
+                                  }
                   }
               ]
 }
