@@ -6,7 +6,7 @@ Nunca abre nem executa o jogo recebido. Quem autoriza é só o dono do repositó
   python ferramentas/criadores.py           confere, publica e responde
   python ferramentas/criadores.py juntar    só refaz catalogo.json e index.html com os jogos dos criadores
 """
-import glob, hashlib, html, io, json, os, re, shutil, subprocess, sys, tempfile, urllib.error, urllib.parse, urllib.request, zipfile
+import glob, hashlib, html, io, json, os, re, shutil, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, zipfile
 
 REPO = os.environ.get('GITHUB_REPOSITORY', 'PauloHenriqueXD/fusion-hub')
 DONO = REPO.split('/')[0]
@@ -456,8 +456,11 @@ def main():
     gh = GitHub(os.environ['GH_TOKEN'])
     robo = Robo(gh, enviar_para_o_github)
     falhas = robo.rodar()
-    # Um envio feito pelo robô não dispara a publicação da página sozinho
-    if robo.mudou: gh.pedir('POST', f'/repos/{REPO}/pages/builds')
+    if robo.mudou:
+        # O envio costuma publicar a página sozinho. Só pede se não publicou: pedir junto cancela a outra e gera aviso de erro
+        commit = subprocess.run(['git', 'rev-parse', 'HEAD'], capture_output=True, text=True, check=True).stdout.strip()
+        time.sleep(60)
+        if not any(p['commit'] == commit for p in gh.pedir('GET', f'/repos/{REPO}/pages/builds?per_page=5') or []): gh.pedir('POST', f'/repos/{REPO}/pages/builds')
     print('mudanças:', robo.mudou or 'nenhuma')
     if falhas: sys.exit(1)
 
