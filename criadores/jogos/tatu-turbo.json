@@ -1,0 +1,45 @@
+{
+ "jogo": {
+  "id": "tatu-turbo",
+  "name": "Tatu Turbo",
+  "developer": "Guilherme SF",
+  "tagline": "Corra, enrole-se e atravesse loops com um tatu-bola em três zonas cheias de segredos.",
+  "description": "Tatu Turbo é um jogo de plataforma 2.5D de alta velocidade. Você controla um tatu-bola que corre, pula, rola e dispara com o giro turbo por morros de ipês, praias e uma fábrica cheia de neon, até enfrentar o Tamanduá-Tanque.\n\nCada zona tem pistas altas, cavernas e muros rachados que escondem sementes douradas. Ache as 15 para liberar o Tatu Dourado.\n\nNão precisa de internet nem de conta. Funciona com teclado, controle ou toque na tela.",
+  "news": [
+   "Primeira versão."
+  ],
+  "partner": true,
+  "windows": {
+   "version": "1.0.0",
+   "url": "https://github.com/Guilherme2006/tatu-turbo/releases/download/v1.0.0/TatuTurbo-Windows-1.0.0.zip",
+   "size": 37436288,
+   "sha256": "30a65b60453691c3e669d1612b16b743d6e99a9237aeb63c8ac12a438b1f6b3b",
+   "installedSize": 97099508,
+   "folder": "tatu-turbo",
+   "exe": "TatuTurbo.exe"
+  },
+  "android": {
+   "version": "1.0.0",
+   "url": "https://github.com/Guilherme2006/tatu-turbo/releases/download/v1.0.0/TatuTurbo-Android-1.0.0.apk",
+   "size": 21542569,
+   "sha256": "e967a47145a17457ba7fead8e2d70f0d4634382823ef8b4983cab2362668a378",
+   "versionCode": 10000,
+   "package": "com.tatuturbo.jogo"
+  },
+  "cover": "tatu-turbo/capa.jpg?v=eb84f199",
+  "screenshots": [
+   "tatu-turbo/tela1.jpg?v=e9fdba59",
+   "tatu-turbo/tela2.jpg?v=6f31885b",
+   "tatu-turbo/tela3.jpg?v=e2519d69",
+   "tatu-turbo/tela4.jpg?v=bc265f42",
+   "tatu-turbo/tela5.jpg?v=62e2e9a8"
+  ]
+ },
+ "controle": {
+  "repositorio": 1500956140,
+  "dono": 84093543,
+  "assinatura": "d3e9a26d1db72cdf8c73704edff1ac010e7c493a09a8e4b36241e9306f34f2ef",
+  "pedido": 5,
+  "aviso": null
+ }
+}
