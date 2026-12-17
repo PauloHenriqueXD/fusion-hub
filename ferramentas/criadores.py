@@ -12,7 +12,7 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'PauloHenriqueXD/fusion-hub')
 DONO = REPO.split('/')[0]
 ARQUIVO_MAXIMO = 2_000_000_000
 PACOTES_RESERVADOS = ('com.criticalpulse.', 'com.fusionhub.')
-NOMES_RESERVADOS = ('fusion hub', 'fusionhub')
+NOMES_RESERVADOS = ('fusion hub', 'fusionhub', 'paulohenriquexd')
 DADOS = re.compile(r'<!--conferido (\{.*?\})-->')
 
 
