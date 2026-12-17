@@ -126,6 +126,41 @@
     "tatu-turbo/tela4.jpg?v=bc265f42",
     "tatu-turbo/tela5.jpg?v=62e2e9a8"
    ]
+  },
+  {
+   "id": "space-raid",
+   "name": "Space Raid",
+   "developer": "Guilherme SF",
+   "tagline": "Nave, tiros e meteoros: abra caminho pelo espaço antes que o combustível acabe.",
+   "description": "Space Raid é um jogo de nave 2D no estilo dos fliperamas. Desvie dos meteoros, derrube as naves inimigas e destrua a ponte no fim de cada nível para seguir em frente.\n\nO combustível acaba rápido: pegue os galões no caminho, recupere o escudo e use o tiro duplo. Com o turbo, você avança mais rápido.\n\nSeus melhores resultados ficam no ranking do seu aparelho. Não precisa de internet nem de conta. Em português e inglês, com teclado no PC e toque no celular.\n\nBaseado no Space Raid de Superzer0 (licença MIT). Arte de Kenney. Música: Frozen Jam, de Elle Trudgett (CC BY 3.0).",
+   "news": [
+    "Primeira versão."
+   ],
+   "partner": true,
+   "windows": {
+    "version": "1.0.0",
+    "url": "https://github.com/Guilherme2006/space-raid/releases/download/v1.0.0/SpaceRaid-Windows-1.0.0.zip",
+    "size": 39379391,
+    "sha256": "d2e54684015e31a8daae8669a5b38d976d933d2f7ca72f43b4e3852523f2216c",
+    "installedSize": 101428147,
+    "folder": "space-raid",
+    "exe": "SpaceRaid.exe"
+   },
+   "android": {
+    "version": "1.0.0",
+    "url": "https://github.com/Guilherme2006/space-raid/releases/download/v1.0.0/SpaceRaid-Android-1.0.0.apk",
+    "size": 25671551,
+    "sha256": "d3da173fa266eeb3c8c2303fdf5aa6c4d2b7d3af5522f81d619b78e2b948a929",
+    "versionCode": 10000,
+    "package": "com.guilhermesf.spaceraid"
+   },
+   "cover": "space-raid/capa.jpg?v=9be7a9dc",
+   "screenshots": [
+    "space-raid/tela1.jpg?v=e4544872",
+    "space-raid/tela2.jpg?v=72dc2c83",
+    "space-raid/tela3.jpg?v=0e90505e",
+    "space-raid/tela4.jpg?v=14d273e3"
+   ]
   }
  ]
 }
