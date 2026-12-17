@@ -1,0 +1,30 @@
+name: Cadastro de criador
+description: Para quem foi convidado, ou para trocar o nome de criador
+title: "Cadastro de criador"
+labels: [cadastro]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sua conta na Fusion Hub é a sua conta do GitHub. O cadastro é só para convidados e precisa de aprovação.
+        Já é cadastrado? Envie de novo para trocar o seu nome. Este pedido é público: não escreva dados pessoais.
+  - type: input
+    id: nome
+    attributes:
+      label: Nome de criador
+      description: Aparece em destaque nos seus jogos. Pode ser o nome de um estúdio. Até 40 letras.
+    validations:
+      required: true
+  - type: checkboxes
+    id: combinado
+    attributes:
+      label: O que fica combinado
+      options:
+        - label: Vou enviar só jogos, imagens e músicas meus ou que tenho permissão para usar.
+          required: true
+        - label: Meus jogos não terão vírus, mineração nem coleta escondida de dados.
+          required: true
+        - label: Eu dou suporte aos meus jogos e respondo pelos dados que eles guardam.
+          required: true
+        - label: Sei que a Fusion Hub pode recusar ou retirar um jogo.
+          required: true

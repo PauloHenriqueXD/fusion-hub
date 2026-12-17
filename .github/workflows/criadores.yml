@@ -1,0 +1,34 @@
+name: Criadores
+on:
+  issues:
+    types: [opened, reopened, labeled]
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write   # gravar o catalogo
+  issues: write     # responder aos criadores
+  pages: write      # publicar a pagina
+  actions: write    # manter o agendamento ligado
+# Uma execucao por vez. Cada uma olha tudo, entao perder uma da fila nao faz falta.
+concurrency:
+  group: criadores
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          "$RUNNER_TEMP/py/bin/pip" install -q pillow==11.3.0
+          "$RUNNER_TEMP/py/bin/python" ferramentas/criadores.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      # O GitHub desliga agendamentos de repositorios parados por 60 dias
+      - if: always() && github.event_name == 'schedule'
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/criadores.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}

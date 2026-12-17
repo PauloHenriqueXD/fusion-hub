@@ -1,89 +1,91 @@
 {
-    "schema":  1,
-    "hub":  {
-                "windows":  {
-                                "version":  "2.1.0",
-                                "url":  "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.1.0/FusionHub.exe",
-                                "size":  1276416,
-                                "sha256":  "de5147ba2330c4e816077edab934a73dad07e03168f68aeef287ef75794456fe"
-                            },
-                "android":  {
-                                "version":  "2.1.0",
-                                "versionCode":  20100,
-                                "package":  "com.criticalpulse.hub",
-                                "url":  "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.1.0/FusionHub.apk",
-                                "size":  348930,
-                                "sha256":  "6e16defa5e57520d079aa1dea8ea293ad4d83940e6af17dbc522d9fad426e486"
-                            }
-            },
-    "games":  [
-                  {
-                      "id":  "critical-pulse",
-                      "name":  "Critical Pulse",
-                      "tagline":  "FPS de polícia contra ladrões para jogar com os amigos.",
-                      "description":  "A polícia protege os dois locais e desarma a bomba antes do tempo acabar. Os ladrões escolhem o caminho, plantam a bomba e seguram até explodir. No meio da partida, os lados trocam.\n\nTambém tem mata-mata em times, e os bots completam as equipes. PC e celular jogam juntos, desde que todos na sala estejam na mesma versão.",
-                      "news":  [
-                                   "O celular também pode rodar a partida quando a sala não tem PC.",
-                                   "Estatísticas e rankings separados: geral e só entre jogadores."
-                               ],
-                      "cover":  "critical-pulse/capa.jpg?v=1b69c741",
-                      "screenshots":  [
-                                          "critical-pulse/morro.jpg?v=7a318c2c",
-                                          "critical-pulse/refinaria.jpg?v=28d61247",
-                                          "critical-pulse/vila.jpg?v=c0585a3e",
-                                          "critical-pulse/arena.jpg?v=a9e08197"
-                                      ],
-                      "windows":  {
-                                      "version":  "0.13.0",
-                                      "url":  "https://github.com/PauloHenriqueXD/critical-pulse-jogo/releases/download/v0.13.0/CriticalPulse_0.13.0.zip",
-                                      "size":  92146220,
-                                      "sha256":  "e6e17803c41d3502f156d5187a7d4391aba3d8b8edc6db1b2f28fc6e106482c9",
-                                      "installedSize":  221243201,
-                                      "folder":  "CriticalPulse",
-                                      "exe":  "CriticalPulse.exe"
-                                  },
-                      "android":  {
-                                      "version":  "0.13.0",
-                                      "versionCode":  1300,
-                                      "package":  "com.criticalpulse.game",
-                                      "url":  "https://github.com/PauloHenriqueXD/critical-pulse-jogo/releases/download/v0.13.0/CriticalPulse.apk",
-                                      "size":  104953912,
-                                      "sha256":  "f2db8be231393f65e1b7d550f906fe1efe255bf4679f896fda95740814459647"
-                                  }
-                  },
-                  {
-                      "id":  "sudoku",
-                      "name":  "Sudoku",
-                      "tagline":  "Um desafio novo por dia, com ranking entre os jogadores.",
-                      "description":  "Escolha Fácil, Médio ou Difícil e complete o tabuleiro com caneta e lápis. O lápis serve para anotar possibilidades. Com a caneta, o erro aparece na hora, e no Difícil o terceiro encerra a partida. Cada partida tem 3 dicas.\n\nO Desafio Diário é igual para todo mundo: quem completa no dia ganha bônus. Tempo, precisão e nível viram pontos nos rankings do dia, do mês e geral. Com a mesma conta, você começa no PC e continua no celular.\n\nPrecisa de internet e de uma conta grátis, criada com e-mail ou Google.",
-                      "news":  [
-                                   "Primeira versão, para Windows e Android.",
-                                   "Desafio Diário com calendário e bônus para quem completa no dia.",
-                                   "Rankings do dia, do mês e geral."
-                               ],
-                      "cover":  "sudoku/capa.jpg?v=73790c96",
-                      "screenshots":  [
-                                          "sudoku/partida.jpg?v=0ad12be7",
-                                          "sudoku/escuro.jpg?v=7635d62f",
-                                          "sudoku/calendario.jpg?v=7ad66e6e"
-                                      ],
-                      "windows":  {
-                                      "version":  "1.0.0",
-                                      "url":  "https://github.com/PauloHenriqueXD/sudoku-jogo/releases/download/v1.0.0/Sudoku_1.0.0.zip",
-                                      "size":  479449,
-                                      "sha256":  "9a8a5869479b00955f5e1fc8665df5b6de4f0ba8ca285d8449ce7ca4e9fb8eb1",
-                                      "installedSize":  1445957,
-                                      "folder":  "Sudoku",
-                                      "exe":  "Sudoku.exe"
-                                  },
-                      "android":  {
-                                      "version":  "1.0.0",
-                                      "versionCode":  10000,
-                                      "package":  "com.fusionhub.sudoku",
-                                      "url":  "https://github.com/PauloHenriqueXD/sudoku-jogo/releases/download/v1.0.0/Sudoku.apk",
-                                      "size":  218215,
-                                      "sha256":  "cca591d5f600271f61f36ab070228667fbd83b5b1bb18d5a026914c3551e5fcf"
-                                  }
-                  }
-              ]
+ "schema": 1,
+ "hub": {
+  "windows": {
+   "version": "2.2.0",
+   "url": "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.2.0/FusionHub.exe",
+   "size": 1277440,
+   "sha256": "b55ed8a03fa6c065f96b60e0ae55d3ca6d1a94a800b4fec3219d62d092ae6e35"
+  },
+  "android": {
+   "version": "2.2.0",
+   "versionCode": 20200,
+   "package": "com.criticalpulse.hub",
+   "url": "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.2.0/FusionHub.apk",
+   "size": 348930,
+   "sha256": "31cc760222bdbc44b03532bad627eb131807b8a5b200607f68d2e107305c663f"
+  }
+ },
+ "games": [
+  {
+   "id": "critical-pulse",
+   "name": "Critical Pulse",
+   "developer": "Fusion Hub",
+   "tagline": "FPS de polícia contra ladrões para jogar com os amigos.",
+   "description": "A polícia protege os dois locais e desarma a bomba antes do tempo acabar. Os ladrões escolhem o caminho, plantam a bomba e seguram até explodir. No meio da partida, os lados trocam.\n\nTambém tem mata-mata em times, e os bots completam as equipes. PC e celular jogam juntos, desde que todos na sala estejam na mesma versão.",
+   "news": [
+    "O celular também pode rodar a partida quando a sala não tem PC.",
+    "Estatísticas e rankings separados: geral e só entre jogadores."
+   ],
+   "cover": "critical-pulse/capa.jpg?v=1b69c741",
+   "screenshots": [
+    "critical-pulse/morro.jpg?v=7a318c2c",
+    "critical-pulse/refinaria.jpg?v=28d61247",
+    "critical-pulse/vila.jpg?v=c0585a3e",
+    "critical-pulse/arena.jpg?v=a9e08197"
+   ],
+   "windows": {
+    "version": "0.13.0",
+    "url": "https://github.com/PauloHenriqueXD/critical-pulse-jogo/releases/download/v0.13.0/CriticalPulse_0.13.0.zip",
+    "size": 92146220,
+    "sha256": "e6e17803c41d3502f156d5187a7d4391aba3d8b8edc6db1b2f28fc6e106482c9",
+    "installedSize": 221243201,
+    "folder": "CriticalPulse",
+    "exe": "CriticalPulse.exe"
+   },
+   "android": {
+    "version": "0.13.0",
+    "versionCode": 1300,
+    "package": "com.criticalpulse.game",
+    "url": "https://github.com/PauloHenriqueXD/critical-pulse-jogo/releases/download/v0.13.0/CriticalPulse.apk",
+    "size": 104953912,
+    "sha256": "f2db8be231393f65e1b7d550f906fe1efe255bf4679f896fda95740814459647"
+   }
+  },
+  {
+   "id": "sudoku",
+   "name": "Sudoku",
+   "developer": "Fusion Hub",
+   "tagline": "Um desafio novo por dia, com ranking entre os jogadores.",
+   "description": "Escolha Fácil, Médio ou Difícil e complete o tabuleiro com caneta e lápis. O lápis serve para anotar possibilidades. Com a caneta, o erro aparece na hora, e no Difícil o terceiro encerra a partida. Cada partida tem 3 dicas.\n\nO Desafio Diário é igual para todo mundo: quem completa no dia ganha bônus. Tempo, precisão e nível viram pontos nos rankings do dia, do mês e geral. Com a mesma conta, você começa no PC e continua no celular.\n\nPrecisa de internet e de uma conta grátis, criada com e-mail ou Google.",
+   "news": [
+    "Primeira versão, para Windows e Android.",
+    "Desafio Diário com calendário e bônus para quem completa no dia.",
+    "Rankings do dia, do mês e geral."
+   ],
+   "cover": "sudoku/capa.jpg?v=73790c96",
+   "screenshots": [
+    "sudoku/partida.jpg?v=0ad12be7",
+    "sudoku/escuro.jpg?v=7635d62f",
+    "sudoku/calendario.jpg?v=7ad66e6e"
+   ],
+   "windows": {
+    "version": "1.0.0",
+    "url": "https://github.com/PauloHenriqueXD/sudoku-jogo/releases/download/v1.0.0/Sudoku_1.0.0.zip",
+    "size": 479449,
+    "sha256": "9a8a5869479b00955f5e1fc8665df5b6de4f0ba8ca285d8449ce7ca4e9fb8eb1",
+    "installedSize": 1445957,
+    "folder": "Sudoku",
+    "exe": "Sudoku.exe"
+   },
+   "android": {
+    "version": "1.0.0",
+    "versionCode": 10000,
+    "package": "com.fusionhub.sudoku",
+    "url": "https://github.com/PauloHenriqueXD/sudoku-jogo/releases/download/v1.0.0/Sudoku.apk",
+    "size": 218215,
+    "sha256": "cca591d5f600271f61f36ab070228667fbd83b5b1bb18d5a026914c3551e5fcf"
+   }
+  }
+ ]
 }

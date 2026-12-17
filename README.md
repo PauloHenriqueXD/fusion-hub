@@ -1,6 +1,6 @@
 # Fusion Hub
 
-Nossos jogos em um só lugar, para Windows 10 e 11 e Android 8 ou mais novo. Grátis.
+Jogos de criadores independentes em um só lugar, para Windows 10 e 11 e Android 8 ou mais novo. Grátis.
 
 **[Baixar pela página da Fusion Hub](https://paulohenriquexd.github.io/fusion-hub/)**
 

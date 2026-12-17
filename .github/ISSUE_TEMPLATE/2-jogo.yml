@@ -1,0 +1,13 @@
+name: Enviar jogo novo
+description: Para criadores cadastrados. Versões novas de um jogo aprovado não precisam de pedido
+title: "Jogo novo"
+labels: [jogo]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link do jogo no GitHub
+      description: O repositório criado a partir do modelo, com o fusionhub.json preenchido e a primeira versão publicada.
+      placeholder: https://github.com/voce/seu-jogo
+    validations:
+      required: true

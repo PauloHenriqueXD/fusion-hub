@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Guia dos criadores: Fusion Hub</title>
+<link rel="icon" href="icone.png">
+<style>
+@font-face{font-family:Rajdhani;src:url(fonts/Rajdhani-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Rajdhani;src:url(fonts/Rajdhani-Medium.ttf);font-weight:500;font-display:swap}
+:root{--bg:#12151c;--panel:#1b202a;--text:#e9ecf1;--muted:#aab3c0;--accent:#FFCC00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:500 1.2rem/1.5 Rajdhani,"Segoe UI",sans-serif}
+h1,h2,h3{font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,7vw,3.8rem)}h2{font-size:2rem;margin:2.75rem 0 .75rem}h3{font-size:1.4rem;margin:1.5rem 0 .25rem}
+p{margin:.5rem 0}a{color:var(--accent)}
+.wrap{max-width:820px;margin:0 auto;padding:3rem 1.25rem}header{background:#090b10}header p{font-size:1.35rem}
+.button{display:inline-block;margin:.75rem 0;padding:.7rem 1.4rem;background:var(--accent);color:#14161c;font-weight:700;font-size:1.25rem;text-decoration:none;border-radius:4px}
+.button:hover{background:#FFDB4D}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+li{margin:.45rem 0}ul,ol{padding-left:1.4rem}
+code{font:.9em/1.4 Consolas,monospace;background:var(--panel);padding:.1em .35em;border-radius:3px;overflow-wrap:anywhere}
+.small{color:var(--muted);font-size:1.05rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Guia dos criadores</h1>
+  <p>Coloque seu jogo grátis na Fusion Hub, para Windows, Android ou os dois. Ele continua no seu GitHub, com a sua assinatura e o seu nome em destaque.</p>
+</div></header>
+<main class="wrap" style="padding-top:0">
+<h2>1. Faça seu cadastro</h2>
+<p>O cadastro é para convidados e precisa de aprovação. Sua conta na Fusion Hub é a sua conta do GitHub, sem senha nova. Você escolhe o nome de criador que aparece nos jogos e pode trocar depois, enviando o cadastro de novo.</p>
+<a class="button" href="https://github.com/PauloHenriqueXD/fusion-hub/issues/new?template=1-cadastro.yml">Pedir cadastro</a>
+
+<h2>2. Crie a página do jogo</h2>
+<p>O modelo já vem com a página de download pronta.</p>
+<a class="button" href="https://github.com/PauloHenriqueXD/fusion-hub-modelo/generate">Usar o modelo</a>
+<ol>
+  <li>Crie o repositório como <strong>público</strong>, na mesma conta do cadastro. O código do jogo não precisa estar nele.</li>
+  <li>Preencha o <code>fusionhub.json</code>. O <code>id</code> não pode mudar depois de aprovado.</li>
+  <li>Troque as imagens: a capa em 1600x900 e de 1 a 6 telas em 960x540.</li>
+  <li>Ligue a página em <strong>Settings &gt; Pages</strong>, escolhendo <strong>Deploy from a branch</strong> e <strong>main</strong>.</li>
+</ol>
+
+<h2>3. Publique a primeira versão</h2>
+<p>Em <strong>Releases</strong>, crie uma versão com a etiqueta <code>v1.0.0</code> e anexe um arquivo para cada sistema, de até 2 GB.</p>
+<h3>Windows (zip)</h3>
+<ul>
+  <li>O programa e tudo de que ele precisa, sem instalador. Windows 10 ou 11, 64 bits.</li>
+  <li>O jogo não pode pedir administrador.</li>
+  <li>Grave o progresso do jogador fora da pasta do jogo, porque ela é trocada a cada atualização.</li>
+</ul>
+<h3>Android (apk)</h3>
+<ul>
+  <li>Versão final (release), para Android 8 ou mais novo. O formato <code>.aab</code> não serve.</li>
+  <li>Assine com uma chave sua e <strong>guarde uma cópia em outro lugar</strong>. Sem ela, os celulares recusam suas atualizações.</li>
+  <li>A versão dentro do APK deve ser igual à da etiqueta, e o <code>versionCode</code> deve aumentar sempre.</li>
+</ul>
+
+<h2>4. Envie o jogo</h2>
+<p>Mande o link do repositório. Uma conferência automática responde em alguns minutos. Se algo precisar de correção, ela explica o que é. Depois, a Fusion Hub testa e aprova.</p>
+<a class="button" href="https://github.com/PauloHenriqueXD/fusion-hub/issues/new?template=2-jogo.yml">Enviar jogo novo</a>
+
+<h2>Versões novas</h2>
+<p>Com o jogo aprovado, não precisa pedir mais nada. Atualize as <code>novidades</code> no <code>fusionhub.json</code> e publique uma versão maior em <strong>Releases</strong>, como <code>v1.0.1</code>. Ela passa pela conferência automática e costuma entrar na loja em até uma hora. O resultado aparece no seu pedido do jogo.</p>
+<p>Não troque os arquivos de uma versão já publicada: a hub só instala o arquivo exato que foi conferido. Para corrigir algo, publique outra versão.</p>
+
+<h2>O que fica combinado</h2>
+<ul>
+  <li>O jogo, as imagens e as músicas são seus, ou você tem permissão para usá-los.</li>
+  <li>Nada de vírus, mineração ou coleta escondida de dados.</li>
+  <li>Você dá suporte ao jogo e responde pelos dados que ele guarda.</li>
+  <li>A Fusion Hub pode recusar ou retirar um jogo. Você pode pedir para retirar o seu quando quiser.</li>
+</ul>
+<p class="small">Proteja sua conta do GitHub com a verificação em duas etapas: quem entra nela consegue enviar uma atualização aos seus jogadores.</p>
+</main>
+</body>
+</html>

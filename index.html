@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fusion Hub: nossos jogos em um só lugar</title>
-<meta name="description" content="Baixe, atualize e abra nossos jogos no Windows e no Android.">
+<title>Fusion Hub: jogos para PC e celular em um só lugar</title>
+<meta name="description" content="Baixe, atualize e abra jogos de criadores independentes no Windows e no Android.">
 <link rel="icon" href="icone.png">
 <style>
 @font-face{font-family:Rajdhani;src:url(fonts/Rajdhani-Bold.ttf);font-weight:700;font-display:swap}
@@ -29,6 +29,7 @@ header p{font-size:1.35rem;max-width:36ch}
 .games{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
 article{background:var(--panel);border-radius:6px;overflow:hidden}article div{padding:1rem 1.25rem 1.25rem}
 img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.by strong{color:var(--accent);font-weight:700}
 .steps{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
 ol{padding-left:1.4rem}li{margin:.7rem 0}
 code{font:.85rem/1.4 Consolas,monospace;overflow-wrap:anywhere}
@@ -38,18 +39,19 @@ code{font:.85rem/1.4 Consolas,monospace;overflow-wrap:anywhere}
 <script>if(/Android/i.test(navigator.userAgent))document.body.className="mobile"</script>
 <header><div class="wrap top"><div>
   <h1>Fusion Hub</h1>
-  <p>Nossos jogos em um só lugar, no PC e no celular. Baixe, atualize e jogue por aqui.</p>
+  <p>Jogos de criadores independentes em um só lugar, no PC e no celular. Baixe, atualize e jogue por aqui.</p>
   <div class="buttons">
-    <a class="button exe" href="https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.1.0/FusionHub.exe">Baixar para Windows</a>
-    <a class="button ghost apk" href="https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.1.0/FusionHub.apk">Baixar para Android</a>
+    <a class="button exe" href="https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.2.0/FusionHub.exe">Baixar para Windows</a>
+    <a class="button ghost apk" href="https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.2.0/FusionHub.apk">Baixar para Android</a>
   </div>
-  <p class="small">Grátis. Versão 2.1.0. Windows 10 ou 11 (64 bits) ou Android 8 ou mais novo.</p>
+  <p class="small">Grátis. Versão 2.2.0. Windows 10 ou 11 (64 bits) ou Android 8 ou mais novo.</p>
 </div><img class="logo" src="emblema.png" alt=""></div></header>
 <main>
 <section class="wrap"><h2>Jogos</h2><div class="games">
-<article><img src="critical-pulse/capa.jpg?v=1b69c741" alt="" loading="lazy"><div><h3>Critical Pulse</h3><p>FPS de pol&#237;cia contra ladr&#245;es para jogar com os amigos.</p><p class="small">Windows e Android</p></div></article>
-<article><img src="sudoku/capa.jpg?v=73790c96" alt="" loading="lazy"><div><h3>Sudoku</h3><p>Um desafio novo por dia, com ranking entre os jogadores.</p><p class="small">Windows e Android</p></div></article>
-</div></section>
+<article><img src="critical-pulse/capa.jpg?v=1b69c741" alt="" loading="lazy"><div><h3>Critical Pulse</h3><p class="by">por <strong>Fusion Hub</strong></p><p>FPS de pol&#237;cia contra ladr&#245;es para jogar com os amigos.</p><p class="small">Windows e Android</p></div></article>
+<article><img src="sudoku/capa.jpg?v=73790c96" alt="" loading="lazy"><div><h3>Sudoku</h3><p class="by">por <strong>Fusion Hub</strong></p><p>Um desafio novo por dia, com ranking entre os jogadores.</p><p class="small">Windows e Android</p></div></article>
+<!--criadores-->
+<!--/criadores--></div></section>
 <section class="wrap"><h2>Como instalar</h2><div class="steps">
   <div><h3>No PC</h3><ol>
     <li>Baixe o <strong>FusionHub.exe</strong> e deixe num lugar fácil, como a área de trabalho.</li>
@@ -65,8 +67,8 @@ code{font:.85rem/1.4 Consolas,monospace;overflow-wrap:anywhere}
 </div></section>
 </main>
 <footer class="wrap small">
-  <p>SHA-256 para Windows: <code>de5147ba2330c4e816077edab934a73dad07e03168f68aeef287ef75794456fe</code></p>
-  <p>SHA-256 para Android: <code>6e16defa5e57520d079aa1dea8ea293ad4d83940e6af17dbc522d9fad426e486</code></p>
+  <p>SHA-256 para Windows: <code>b55ed8a03fa6c065f96b60e0ae55d3ca6d1a94a800b4fec3219d62d092ae6e35</code></p>
+  <p>SHA-256 para Android: <code>31cc760222bdbc44b03532bad627eb131807b8a5b200607f68d2e107305c663f</code></p>
 </footer>
 </body>
 </html>
