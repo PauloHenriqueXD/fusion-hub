@@ -92,26 +92,30 @@
    "name": "Tatu Turbo",
    "developer": "Guilherme SF",
    "tagline": "Corra, enrole-se e atravesse loops com um tatu-bola em três zonas cheias de segredos.",
-   "description": "Tatu Turbo é um jogo de plataforma 2.5D de alta velocidade. Você controla um tatu-bola que corre, pula, rola e dispara com o giro turbo por morros de ipês, praias e uma fábrica cheia de neon, até enfrentar o Tamanduá-Tanque.\n\nCada zona tem pistas altas, cavernas e muros rachados que escondem sementes douradas. Ache as 15 para liberar o Tatu Dourado.\n\nNão precisa de internet nem de conta. Funciona com teclado, controle ou toque na tela.",
+   "description": "Tatu Turbo é um jogo de plataforma 2.5D de alta velocidade. Você controla um tatu-bola que corre, pula, rola e dispara com o giro turbo por morros de ipês, praias e uma fábrica cheia de neon. No fim de cada zona, um chefe espera por você.\n\nCada zona tem pistas altas, cavernas e muros rachados que escondem sementes douradas. Ache as 15 para liberar o Tatu Dourado.\n\nDá para jogar sem internet e sem conta. O ranking mundial é opcional e pede só um apelido. Funciona com teclado, controle ou toque na tela.",
    "news": [
-    "Primeira versão."
+    "Chefes novos: Tucano-Bombardeiro na Ipê e Caranguejo-Rei na Praia.",
+    "Investida: no ar, aperte pular de novo para perseguir os inimigos.",
+    "Ranking mundial e corridas contra o fantasma de outros jogadores.",
+    "Progresso na nuvem: continue no celular o que começou no PC.",
+    "Seis visuais para o tatu."
    ],
    "partner": true,
    "windows": {
-    "version": "1.0.0",
-    "url": "https://github.com/Guilherme2006/tatu-turbo/releases/download/v1.0.0/TatuTurbo-Windows-1.0.0.zip",
-    "size": 37436288,
-    "sha256": "30a65b60453691c3e669d1612b16b743d6e99a9237aeb63c8ac12a438b1f6b3b",
-    "installedSize": 97099508,
+    "version": "1.1.0",
+    "url": "https://github.com/Guilherme2006/tatu-turbo/releases/download/v1.1.0/TatuTurbo-Windows-1.1.0.zip",
+    "size": 37463060,
+    "sha256": "7ab9293f5eec049510ff049f5dacecbd2659d8cb293cf4a83a3ee31b03e34d93",
+    "installedSize": 97169860,
     "folder": "tatu-turbo",
     "exe": "TatuTurbo.exe"
    },
    "android": {
-    "version": "1.0.0",
-    "url": "https://github.com/Guilherme2006/tatu-turbo/releases/download/v1.0.0/TatuTurbo-Android-1.0.0.apk",
-    "size": 21542569,
-    "sha256": "e967a47145a17457ba7fead8e2d70f0d4634382823ef8b4983cab2362668a378",
-    "versionCode": 10000,
+    "version": "1.1.0",
+    "url": "https://github.com/Guilherme2006/tatu-turbo/releases/download/v1.1.0/TatuTurbo-Android-1.1.0.apk",
+    "size": 22213953,
+    "sha256": "588b2fa2eba8c304967573ab5f42cdc6f30ef54173fc1f6b11319cfa465e22a5",
+    "versionCode": 10100,
     "package": "com.tatuturbo.jogo"
    },
    "cover": "tatu-turbo/capa.jpg?v=eb84f199",
