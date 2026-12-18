@@ -2,18 +2,18 @@
  "schema": 1,
  "hub": {
   "windows": {
-   "version": "2.3.0",
-   "url": "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.3.0/FusionHub.exe",
+   "version": "2.3.1",
+   "url": "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.3.1/FusionHub.exe",
    "size": 1286144,
-   "sha256": "5b3504f6c7065ae753273fe87aefecfe34bf54e119a393338e42e0590b3b9d15"
+   "sha256": "05e3f0f93bc74d663aea04f8bbdba4d52efb8ab0e7aa42005074e6f72ff849c7"
   },
   "android": {
-   "version": "2.3.0",
-   "versionCode": 20300,
+   "version": "2.3.1",
+   "versionCode": 20301,
    "package": "com.criticalpulse.hub",
-   "url": "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.3.0/FusionHub.apk",
+   "url": "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.3.1/FusionHub.apk",
    "size": 353026,
-   "sha256": "b5f688a283a8d3e9d679cce703b707938de024fbdf3a4037156613f00f8227c9"
+   "sha256": "f45d4cd893477f8a0b94aaaa531a2c833c6928512c898830a3e9266fa28b98e6"
   }
  },
  "games": [
