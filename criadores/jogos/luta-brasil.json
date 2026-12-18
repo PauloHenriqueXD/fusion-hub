@@ -1,0 +1,44 @@
+{
+ "jogo": {
+  "id": "luta-brasil",
+  "name": "Luta Brasil",
+  "developer": "Guilherme SF",
+  "tagline": "Jogo de luta de fliperama com capoeira, cangaço, jiu-jitsu e luta livre.",
+  "description": "Luta Brasil é um jogo de luta 2D em pixel art, no estilo dos fliperamas antigos, com quatro lutadores brasileiros.\n\nTião Ginga luta capoeira e vem de Salvador. Lampejo é um cangaceiro do Sertão que arremessa o chapéu. Duda Faixa-Preta usa o jiu-jitsu do Rio para derrubar e raspar. Tanque é um lutador de luta livre de Manaus, lento mas fortíssimo. Cada um tem três golpes especiais, agarrão, combos e contra-ataques.\n\nSão quatro cenários: uma laje no morro no pôr do sol, o Sertão, a beira do Rio Negro e o Pelourinho, cada um com sua música.\n\nModos: Arcade (quatro lutas contra o computador, com quatro níveis de dificuldade), Versus para dois jogadores no mesmo computador e Treino.\n\nNo PC, jogue com teclado ou controle. No celular, use o direcional e os botões na tela. O botão ESP solta o golpe especial sem precisar fazer o movimento.",
+  "news": [
+   "Primeira versão."
+  ],
+  "partner": true,
+  "windows": {
+   "version": "1.0.0",
+   "url": "https://github.com/Guilherme2006/luta-brasil/releases/download/v1.0.0/LutaBrasil-Windows-1.0.0.zip",
+   "size": 37140666,
+   "sha256": "22540c41fc21108a12603b99d0ab8f1afd2b1a1bf306cedc2a66ae938c65dbad",
+   "installedSize": 96974450,
+   "folder": "luta-brasil",
+   "exe": "LutaBrasil.exe"
+  },
+  "android": {
+   "version": "1.0.0",
+   "url": "https://github.com/Guilherme2006/luta-brasil/releases/download/v1.0.0/LutaBrasil-Android-1.0.0.apk",
+   "size": 19984947,
+   "sha256": "f3cabda6fb734ef85f6dbc6d96de0bb8fad2836b4fb7136a40b86d03db6e5d29",
+   "versionCode": 10000,
+   "package": "com.guilhermesf.lutabrasil"
+  },
+  "cover": "luta-brasil/capa.jpg?v=641006f5",
+  "screenshots": [
+   "luta-brasil/tela1.jpg?v=bc8efcbb",
+   "luta-brasil/tela2.jpg?v=0d3f956f",
+   "luta-brasil/tela3.jpg?v=9812ccfd",
+   "luta-brasil/tela4.jpg?v=45426b0a"
+  ]
+ },
+ "controle": {
+  "repositorio": 1502143183,
+  "dono": 84093543,
+  "assinatura": "d3e9a26d1db72cdf8c73704edff1ac010e7c493a09a8e4b36241e9306f34f2ef",
+  "pedido": 8,
+  "aviso": null
+ }
+}
