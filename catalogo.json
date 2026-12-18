@@ -130,7 +130,8 @@
    "tagline": "Comande um blindado, derrube muros e proteja o QG da comunidade.",
    "description": "Máquinas invasoras chegam em ondas, e o QG não aguenta muito. Ande pelas vielas, derrube muros, use os barris explosivos a seu favor e não deixe ninguém chegar à base.\n\nSão quatro tipos de inimigo: batedor, pesado, artilharia e atirador. Entre as ondas, você escolhe uma de três melhorias, então cada partida segue um caminho diferente.\n\nDá para jogar sem internet e sem conta. Entrando com o Google, sua melhor partida entra nos rankings do dia, do mês e geral, com a mesma conta no PC e no celular.",
    "news": [
-    "Primeira versão, para Windows. A versão para Android está em correção e volta em breve.",
+    "O jogo agora funciona no celular: a primeira versão abria sem mostrar a arena.",
+    "Bem mais leve no Android.",
     "Ondas sem fim, quatro tipos de inimigo e melhorias à sua escolha.",
     "Rankings do dia, do mês e geral, com a mesma conta no PC e no celular."
    ],
@@ -143,13 +144,21 @@
     "batalha-dos-blindados/celular.jpg?v=02992ac8"
    ],
    "windows": {
-    "version": "1.0.0",
-    "url": "https://github.com/PauloHenriqueXD/batalha-dos-blindados-jogo/releases/download/v1.0.0/BatalhaDosBlindados_1.0.0.zip",
-    "size": 58728516,
-    "sha256": "0d7302f0e905fa799b4e2cadbd80778ab4a7cc4d4615a61a4f7402b45f829945",
-    "installedSize": 156189755,
+    "version": "1.0.1",
+    "url": "https://github.com/PauloHenriqueXD/batalha-dos-blindados-jogo/releases/download/v1.0.1/BatalhaDosBlindados_1.0.1.zip",
+    "size": 58731185,
+    "sha256": "d9c0fb08ae25610dc5c95b60aed0b71d16c680688b0c89f02fe2d02d1bd7b6e7",
+    "installedSize": 156200827,
     "folder": "BatalhaDosBlindados",
     "exe": "BatalhaDosBlindados.exe"
+   },
+   "android": {
+    "version": "1.0.1",
+    "versionCode": 6,
+    "package": "com.fusionhub.batalhadosblindados",
+    "url": "https://github.com/PauloHenriqueXD/batalha-dos-blindados-jogo/releases/download/v1.0.1/BatalhaDosBlindados.apk",
+    "size": 45337460,
+    "sha256": "66a2bdd8d8917306d0a20b9d2bee1020c58c5354f2e2f55e8f7531a79436ad14"
    }
   },
   {
