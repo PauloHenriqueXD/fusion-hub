@@ -1,0 +1,44 @@
+{
+ "jogo": {
+  "id": "capivara-gulosa",
+  "name": "Capivara Gulosa",
+  "developer": "Guilherme SF",
+  "tagline": "Coma todo o capim do labirinto fugindo da onça, da cobra, do lobo-guará e do jacaré.",
+  "description": "Capivara Gulosa é um jogo de labirinto com bichos do Brasil. A capivara precisa comer todo o capim sem ser pega pelos quatro caçadores, e cada um tem seu jeito: a onça vai direto, a cobra corta o caminho, o lobo-guará fecha o cerco e o jacaré é imprevisível.\n\nPegue o guaraná para deixar os bichos com medo e corra atrás deles. Frutas como pitanga, caju, jabuticaba e açaí valem muitos pontos.\n\nSão três labirintos (Brejo, Cerrado e Pantanal), e a cada fase os bichos ficam mais rápidos. Seus 5 melhores resultados ficam salvos no aparelho. Não precisa de internet nem de conta.\n\nNo PC, jogue com teclado ou controle. No celular, use as setas na tela ou deslize o dedo.",
+  "news": [
+   "Primeira versão."
+  ],
+  "partner": true,
+  "windows": {
+   "version": "1.0.0",
+   "url": "https://github.com/Guilherme2006/capivara-gulosa/releases/download/v1.0.0/CapivaraGulosa-Windows-1.0.0.zip",
+   "size": 37180691,
+   "sha256": "792d5516ad26e155b5cf2ae5ac21eaf1919c69775108cae31c61bb2e9d8ed0bf",
+   "installedSize": 96949146,
+   "folder": "capivara-gulosa",
+   "exe": "CapivaraGulosa.exe"
+  },
+  "android": {
+   "version": "1.0.0",
+   "url": "https://github.com/Guilherme2006/capivara-gulosa/releases/download/v1.0.0/CapivaraGulosa-Android-1.0.0.apk",
+   "size": 20127283,
+   "sha256": "59ca4e68a71a02d5a829e46f374576a88b3ff17fd346a471d436bddf2d195acf",
+   "versionCode": 10000,
+   "package": "com.guilhermesf.capivaragulosa"
+  },
+  "cover": "capivara-gulosa/capa.jpg?v=cff1deeb",
+  "screenshots": [
+   "capivara-gulosa/tela1.jpg?v=036ab90f",
+   "capivara-gulosa/tela2.jpg?v=18e8dc75",
+   "capivara-gulosa/tela3.jpg?v=0ec4e0cc",
+   "capivara-gulosa/tela4.jpg?v=485aaca1"
+  ]
+ },
+ "controle": {
+  "repositorio": 1501991700,
+  "dono": 84093543,
+  "assinatura": "d3e9a26d1db72cdf8c73704edff1ac010e7c493a09a8e4b36241e9306f34f2ef",
+  "pedido": 7,
+  "aviso": null
+ }
+}
