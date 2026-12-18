@@ -2,18 +2,18 @@
  "schema": 1,
  "hub": {
   "windows": {
-   "version": "2.2.0",
-   "url": "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.2.0/FusionHub.exe",
-   "size": 1277440,
-   "sha256": "b55ed8a03fa6c065f96b60e0ae55d3ca6d1a94a800b4fec3219d62d092ae6e35"
+   "version": "2.3.0",
+   "url": "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.3.0/FusionHub.exe",
+   "size": 1286144,
+   "sha256": "5b3504f6c7065ae753273fe87aefecfe34bf54e119a393338e42e0590b3b9d15"
   },
   "android": {
-   "version": "2.2.0",
-   "versionCode": 20200,
+   "version": "2.3.0",
+   "versionCode": 20300,
    "package": "com.criticalpulse.hub",
-   "url": "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.2.0/FusionHub.apk",
-   "size": 348930,
-   "sha256": "31cc760222bdbc44b03532bad627eb131807b8a5b200607f68d2e107305c663f"
+   "url": "https://github.com/PauloHenriqueXD/fusion-hub/releases/download/v2.3.0/FusionHub.apk",
+   "size": 353026,
+   "sha256": "b5f688a283a8d3e9d679cce703b707938de024fbdf3a4037156613f00f8227c9"
   }
  },
  "games": [
@@ -130,7 +130,7 @@
    "tagline": "Comande um blindado, derrube muros e proteja o QG da comunidade.",
    "description": "Máquinas invasoras chegam em ondas, e o QG não aguenta muito. Ande pelas vielas, derrube muros, use os barris explosivos a seu favor e não deixe ninguém chegar à base.\n\nSão quatro tipos de inimigo: batedor, pesado, artilharia e atirador. Entre as ondas, você escolhe uma de três melhorias, então cada partida segue um caminho diferente.\n\nDá para jogar sem internet e sem conta. Entrando com o Google, sua melhor partida entra nos rankings do dia, do mês e geral, com a mesma conta no PC e no celular.",
    "news": [
-    "Primeira versão, para Windows e Android.",
+    "Primeira versão, para Windows. A versão para Android está em correção e volta em breve.",
     "Ondas sem fim, quatro tipos de inimigo e melhorias à sua escolha.",
     "Rankings do dia, do mês e geral, com a mesma conta no PC e no celular."
    ],
@@ -150,14 +150,6 @@
     "installedSize": 156189755,
     "folder": "BatalhaDosBlindados",
     "exe": "BatalhaDosBlindados.exe"
-   },
-   "android": {
-    "version": "1.0.0",
-    "versionCode": 5,
-    "package": "com.fusionhub.batalhadosblindados",
-    "url": "https://github.com/PauloHenriqueXD/batalha-dos-blindados-jogo/releases/download/v1.0.0/BatalhaDosBlindados.apk",
-    "size": 45591412,
-    "sha256": "99e7407abb3027f959172ade8a024d413d0842b72167494ef686b09b316bbb50"
    }
   },
   {
