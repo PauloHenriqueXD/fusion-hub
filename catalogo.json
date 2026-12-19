@@ -166,12 +166,10 @@
    "name": "Truco Mão Leve",
    "developer": "PauloHenriqueXD",
    "tagline": "Truco em duplas, com sinais, blefe e trapaças que podem ser flagradas.",
-   "description": "Jogue truco em duplas, no Paulista ou no Mineiro, até 12 pontos. Faça sinais para o parceiro, ou use os mesmos sinais para enganar a mesa.\n\nUma vez por mão, dá para espiar a carta de um adversário ou trocar uma carta sua com a mão leve. Toda trapaça aparece em um gesto rápido: se você perceber, toque em Flagrar e tire 3 pontos da outra dupla. Mas cuidado, porque acusar errado custa 3 pontos para a sua.\n\nJogue contra bots, sem internet, com amigos por código de sala ou com quem estiver na fila. A conta é opcional: com ela, as partidas da fila com 4 pessoas valem pontos, patentes e lugar nos rankings do dia, do mês e da temporada.",
+   "description": "Jogue truco em duplas, no Paulista ou no Mineiro, até 12 pontos. Faça sinais para o parceiro, ou use os mesmos sinais para enganar a mesa.\n\nUma vez por mão, dá para espiar a carta de um adversário ou trocar uma carta sua com a mão leve. Toda trapaça aparece em um gesto rápido: se você perceber, toque em Flagrar e tire 3 pontos da outra dupla. Mas cuidado, porque acusar errado custa 3 pontos para a sua.\n\nJogue contra bots, sem internet, com amigos por código de sala ou com quem estiver na fila. A conta é opcional: com ela, as partidas da fila valem pontos, patentes e lugar nos rankings do dia, do mês e da temporada.",
    "news": [
-    "Primeira versão, para Windows e Android.",
-    "Modos Paulista e Mineiro, com sinais e trapaças.",
-    "Partidas contra bots, com amigos ou na fila online.",
-    "Ranking, patentes e a mesma conta no PC e no celular."
+    "Partidas da fila completadas com bots agora valem pontos, com pelo menos 2 pessoas na mesa.",
+    "Com zero pontos, a dupla não pode mais usar a mão leve."
    ],
    "cover": "truco-mao-leve/capa.jpg?v=5ac40e08",
    "screenshots": [
@@ -181,21 +179,21 @@
     "truco-mao-leve/sinais.jpg?v=ba56f4b5"
    ],
    "windows": {
-    "version": "1.0.0",
-    "url": "https://github.com/PauloHenriqueXD/truco-mao-leve-jogo/releases/download/v1.0.0/TrucoMaoLeve_1.0.0.zip",
-    "size": 790464,
-    "sha256": "aeafa7c00273aa33043576d74587e550556dc0594a306e07de69790aec5e4d57",
-    "installedSize": 1781848,
+    "version": "1.1.0",
+    "url": "https://github.com/PauloHenriqueXD/truco-mao-leve-jogo/releases/download/v1.1.0/TrucoMaoLeve_1.1.0.zip",
+    "size": 790826,
+    "sha256": "7db429bcbc2d4db0d4d91e17bf5d86bdc7a2c2eee942789d9f81c8cf95e81d61",
+    "installedSize": 1782960,
     "folder": "TrucoMaoLeve",
     "exe": "TrucoMaoLeve.exe"
    },
    "android": {
-    "version": "1.0.0",
-    "versionCode": 10000,
+    "version": "1.1.0",
+    "versionCode": 10100,
     "package": "com.fusionhub.trucomaoleve",
-    "url": "https://github.com/PauloHenriqueXD/truco-mao-leve-jogo/releases/download/v1.0.0/TrucoMaoLeve.apk",
+    "url": "https://github.com/PauloHenriqueXD/truco-mao-leve-jogo/releases/download/v1.1.0/TrucoMaoLeve.apk",
     "size": 595392,
-    "sha256": "8a429b1dfd9464f15b889be265f4f4200bbb0db28b1c92d2897d621964a3aa56"
+    "sha256": "30ce2d3fab7c7c34e2ed810142c22a2f509fe727beeb9a1758ffccc2b203d462"
    }
   },
   {
