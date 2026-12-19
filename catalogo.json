@@ -342,6 +342,41 @@
     "luta-brasil/tela3.jpg?v=9812ccfd",
     "luta-brasil/tela4.jpg?v=45426b0a"
    ]
+  },
+  {
+   "id": "kart-brasil",
+   "name": "Kart Brasil",
+   "developer": "Guilherme SF",
+   "tagline": "Corrida de kart pelo Brasil com tatu, capivara e os lutadores do Luta Brasil.",
+   "description": "Kart Brasil é uma corrida de kart com câmera atrás do kart, em pixel art no estilo do Super Nintendo.\n\nSão 6 pilotos: o Tatu do Tatu Turbo, a Capivara da Capivara Gulosa e Tião Ginga, Lampejo, Duda e Tanque do Luta Brasil. Cada um tem velocidade, aceleração, curva e peso diferentes.\n\nCorra em 4 pistas: Copacabana, o Sertão, a Amazônia e São Paulo à noite. Pegue as caixas verde e amarelas para ganhar itens: coco, chinelo voador, poça de dendê e café turbo. Derrape nas curvas para ganhar turbo.\n\nModos: Campeonato de 4 corridas contra o computador (50cc, 100cc e 150cc), Corrida livre, 2 jogadores em tela dividida no PC e Online, com salas por código para correr com um amigo pela internet.\n\nNo PC, jogue com teclado ou controle. No celular, o kart acelera sozinho e você usa os botões na tela.",
+   "news": [
+    "Primeira versão."
+   ],
+   "partner": true,
+   "windows": {
+    "version": "1.0.0",
+    "url": "https://github.com/Guilherme2006/kart-brasil/releases/download/v1.0.0/KartBrasil-Windows-1.0.0.zip",
+    "size": 37162618,
+    "sha256": "ef7ae972b0d3f06cdf5814b62314b9c759305b47e2c69cdf695af4620bacbb94",
+    "installedSize": 96976286,
+    "folder": "kart-brasil",
+    "exe": "KartBrasil.exe"
+   },
+   "android": {
+    "version": "1.0.0",
+    "url": "https://github.com/Guilherme2006/kart-brasil/releases/download/v1.0.0/KartBrasil-Android-1.0.0.apk",
+    "size": 23217541,
+    "sha256": "251dabb7691644825a7803fbb54544d46f46ecb68cc2ce6cd35ac9b214770834",
+    "versionCode": 10000,
+    "package": "com.guilhermesf.kartbrasil"
+   },
+   "cover": "kart-brasil/capa.jpg?v=8698ca26",
+   "screenshots": [
+    "kart-brasil/tela1.jpg?v=94a105f7",
+    "kart-brasil/tela2.jpg?v=860eb9ea",
+    "kart-brasil/tela3.jpg?v=06ac5948",
+    "kart-brasil/tela4.jpg?v=56082be7"
+   ]
   }
  ]
 }
