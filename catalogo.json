@@ -168,32 +168,32 @@
    "tagline": "Truco em duplas, com sinais, blefe e trapaças que podem ser flagradas.",
    "description": "Jogue truco em duplas, no Paulista ou no Mineiro, até 12 pontos. Faça sinais para o parceiro, ou use os mesmos sinais para enganar a mesa.\n\nUma vez por mão, dá para espiar a carta de um adversário ou trocar uma carta sua com a mão leve. Toda trapaça aparece em um gesto rápido: se você perceber, toque em Flagrar e tire 3 pontos da outra dupla. Mas cuidado, porque acusar errado custa 3 pontos para a sua.\n\nJogue contra bots, sem internet, com amigos por código de sala ou com quem estiver na fila. A conta é opcional: com ela, as partidas da fila valem pontos, patentes e lugar nos rankings do dia, do mês e da temporada.",
    "news": [
-    "Partidas da fila completadas com bots agora valem pontos, com pelo menos 2 pessoas na mesa.",
-    "Com zero pontos, a dupla não pode mais usar a mão leve."
+    "O jogo não escreve mais o que cada sinal significa: agora só aparece a careta.",
+    "Os bonecos ganharam movimentos que não valem nada, só para confundir."
    ],
    "cover": "truco-mao-leve/capa.jpg?v=5ac40e08",
    "screenshots": [
-    "truco-mao-leve/partida.jpg?v=1b9f0602",
+    "truco-mao-leve/partida.jpg?v=a6312e80",
     "truco-mao-leve/truco.jpg?v=8e9f78b3",
     "truco-mao-leve/trapaca.jpg?v=af913fbc",
-    "truco-mao-leve/sinais.jpg?v=ba56f4b5"
+    "truco-mao-leve/sinais.jpg?v=914ac172"
    ],
    "windows": {
-    "version": "1.1.0",
-    "url": "https://github.com/PauloHenriqueXD/truco-mao-leve-jogo/releases/download/v1.1.0/TrucoMaoLeve_1.1.0.zip",
-    "size": 790826,
-    "sha256": "7db429bcbc2d4db0d4d91e17bf5d86bdc7a2c2eee942789d9f81c8cf95e81d61",
-    "installedSize": 1782960,
+    "version": "1.1.1",
+    "url": "https://github.com/PauloHenriqueXD/truco-mao-leve-jogo/releases/download/v1.1.1/TrucoMaoLeve_1.1.1.zip",
+    "size": 791490,
+    "sha256": "bb3a6b485a405c38bf9717e95c70e33fc14e831f214323cc6d5cbf80f82bbe3a",
+    "installedSize": 1785419,
     "folder": "TrucoMaoLeve",
     "exe": "TrucoMaoLeve.exe"
    },
    "android": {
-    "version": "1.1.0",
-    "versionCode": 10100,
+    "version": "1.1.1",
+    "versionCode": 10101,
     "package": "com.fusionhub.trucomaoleve",
-    "url": "https://github.com/PauloHenriqueXD/truco-mao-leve-jogo/releases/download/v1.1.0/TrucoMaoLeve.apk",
+    "url": "https://github.com/PauloHenriqueXD/truco-mao-leve-jogo/releases/download/v1.1.1/TrucoMaoLeve.apk",
     "size": 595392,
-    "sha256": "30ce2d3fab7c7c34e2ed810142c22a2f509fe727beeb9a1758ffccc2b203d462"
+    "sha256": "1491c04cc2d407d1cbe3596ae02c64311bda765dc13313aa98ab80da04ef7f4f"
    }
   },
   {
