@@ -375,6 +375,40 @@
     "kart-brasil/tela3.jpg?v=06ac5948",
     "kart-brasil/tela4.jpg?v=56082be7"
    ]
+  },
+  {
+   "id": "roda-do-saber",
+   "name": "Roda do Saber",
+   "developer": "Guilherme SF",
+   "tagline": "Gire a roleta, responda perguntas e junte as 6 coroas.",
+   "description": "Roda do Saber é um jogo de perguntas e respostas para PC e celular.\n\nGire a roleta para sortear o tema: Geografia, História, Ciências, Esportes, Artes ou Entretenimento. Você tem 20 segundos para responder. Acertou, joga de novo; errou, passa a vez.\n\nAcertou 3 seguidas ou caiu na fatia da coroa? Escolha um tema e responda valendo a coroa dele. Ganha quem juntar as 6 coroas primeiro.\n\nSão 600 perguntas em português. Jogue contra o computador (fácil, médio ou difícil) ou online com um amigo, criando uma sala e passando o código de 4 letras. Funciona entre PC e celular.",
+   "news": [
+    "Primeira versão."
+   ],
+   "partner": true,
+   "windows": {
+    "version": "1.0.0",
+    "url": "https://github.com/Guilherme2006/roda-do-saber/releases/download/v1.0.0/RodaDoSaber-Windows-1.0.0.zip",
+    "size": 37346953,
+    "sha256": "74b647fb51ab037fcdcfa91f23a7b4e3a1717084f18ccc0e6aa365cafe50118a",
+    "installedSize": 97247763,
+    "folder": "roda-do-saber",
+    "exe": "RodaDoSaber.exe"
+   },
+   "android": {
+    "version": "1.0.0",
+    "url": "https://github.com/Guilherme2006/roda-do-saber/releases/download/v1.0.0/RodaDoSaber-Android-1.0.0.apk",
+    "size": 23417749,
+    "sha256": "b4a5226291ba2b2ee0df564fa7082ad9c6b8b0afc5d8b9bddd1c6b6e70f2504d",
+    "versionCode": 10000,
+    "package": "com.guilhermesf.rodadosaber"
+   },
+   "cover": "roda-do-saber/capa.jpg?v=44a1c201",
+   "screenshots": [
+    "roda-do-saber/tela1.jpg?v=ac90c5e5",
+    "roda-do-saber/tela2.jpg?v=ab67e555",
+    "roda-do-saber/tela3.jpg?v=3c80dc9f"
+   ]
   }
  ]
 }
